@@ -3,308 +3,575 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
     <meta
       name="description"
-      content="Christina Anett Osbakk - Front-End Development student showcasing web development projects, UI/UX design skills, and AI-assisted coding expertise."
+      content="Christina Anett Osbakk - Front-End Development student and creative developer."
     />
-    <meta
-      name="keywords"
-      content="front-end developer, web developer, UI/UX design, portfolio, HTML, CSS, JavaScript"
-    />
+
     <meta name="author" content="Christina Anett Osbakk" />
-    <title>Christina Osbakk - Front-End Developer Portfolio</title>
+
+    <title>Christina Osbakk | Front-End Developer</title>
+
     <link rel="stylesheet" href="style.css" />
     <script src="portfolio.js" defer></script>
   </head>
-  <body>
-    <!-- Skip to main content link for accessibility -->
-    <a href="#main-content" class="skip-link">Skip to main content</a>
 
-    <!-- Main Content -->
-    <div class="container">
-      <div class="main" id="main-content">
-        <!-- Hero Section -->
-        <section class="hero">
+  <body>
+    <a href="#main-content" class="skip-link"> Skip to main content </a>
+
+    <header class="site-header">
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html" class="brand">
+          CAO
+          <span>Christina Anett Osbakk</span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Open navigation"
+          aria-expanded="false"
+          aria-controls="site-links"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="site-links" id="site-links">
+          <a href="index.html" aria-current="page">Home</a>
+          <a href="#projects">Work</a>
+          <a href="about.html">About</a>
+          <a href="#contact">Contact</a>
+
+          <a
+            href="https://github.com/Osbakk88"
+            class="nav-github"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub ↗
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <!-- Hero section -->
+
+      <section class="hero">
+        <div class="hero-inner container">
           <div class="hero-content">
-            <h1 class="hero-title">Christina Anett Osbakk</h1>
-            <p class="hero-subtitle">
-              Front-End Development Student | AI Coding Enthusiast
+            <p class="eyebrow">Hello, I'm Christina — Based in Norway</p>
+
+            <h1 class="hero-title">
+              Christina Anett<br />
+              Osbakk
+            </h1>
+
+            <p class="hero-subtitle">Front-End Development Student</p>
+
+            <p class="hero-description">
+              Passionate about creating clean, accessible and user-friendly
+              digital experiences, with an eye for design, detail and usability.
             </p>
+
             <div class="hero-cta">
-              <a href="#projects" class="btn btn-primary">View My Work</a>
-              <a href="about.html" class="btn btn-outline">About Me</a>
-              <a href="#contact" class="btn btn-outline">Get In Touch</a>
+              <a href="#projects" class="btn btn-primary"> View My Work ↗ </a>
+
+              <a href="about.html" class="btn btn-outline"> About Me </a>
             </div>
+
+            <ul class="hero-tech" aria-label="Technologies and tools">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>TypeScript</li>
+              <li>Sass</li>
+              <li>Tailwind</li>
+              <li>Figma</li>
+            </ul>
           </div>
+
           <div class="hero-image">
             <div class="profile-image-container">
               <img
-                src="assets/Christina2.jpeg"
-                alt="Christina Anett Osbakk"
+                src="assets/Christina3.png"
+                alt="Portrait of Christina Anett Osbakk"
+                width="1100"
+                height="1430"
                 class="profile-image"
+                fetchpriority="high"
               />
             </div>
           </div>
-        </section>
+        </div>
 
-        <!-- Skills Section -->
-        <section class="skills">
-          <h2 class="section-title">What I Do</h2>
-          <div class="skills-grid">
-            <div class="skill-card">
-              <div class="skill-icon" role="img" aria-label="Design icon">
-                🎨
+        <svg
+          class="hero-waves"
+          viewBox="0 0 1440 220"
+          preserveAspectRatio="none"
+          aria-hidden="true"
+        >
+          <g fill="none" stroke="currentColor" stroke-width="1">
+            <path d="M-50 30 C200 -80 180 220 520 170 S1000 260 1490 0" />
+            <path d="M-50 40 C200 -70 180 230 520 180 S1000 270 1490 10" />
+            <path d="M-50 50 C200 -60 180 240 520 190 S1000 280 1490 20" />
+            <path d="M-50 60 C200 -50 180 250 520 200 S1000 290 1490 30" />
+            <path d="M-50 70 C200 -40 180 260 520 210 S1000 300 1490 40" />
+            <path d="M-50 80 C200 -30 180 270 520 220 S1000 310 1490 50" />
+            <path d="M-50 90 C200 -20 180 280 520 230 S1000 320 1490 60" />
+            <path d="M-50 100 C200 -10 180 290 520 240 S1000 330 1490 70" />
+          </g>
+        </svg>
+
+        <a href="#projects" class="scroll-cue">
+          Scroll to explore
+          <span aria-hidden="true">↓</span>
+        </a>
+      </section>
+
+      <!-- Projects section -->
+
+      <section class="projects section" id="projects">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">My work</p>
+            <h2 class="section-title">Selected Projects</h2>
+          </div>
+
+          <div class="projects-grid">
+            <article class="project-card project-card-featured">
+              <div class="project-image">
+                <img
+                  src="assets/dopamin.png"
+                  alt="Dopamin? website with the heading: Når pappa har Parkinson, er det lov å lure"
+                  width="1280"
+                  height="720"
+                  loading="lazy"
+                />
               </div>
+
+              <div class="project-content">
+                <p class="project-badge">Personal project</p>
+                <h3>Dopamin?</h3>
+
+                <p>
+                  A Norwegian information site for young people who have a
+                  parent with Parkinson's. It offers honest answers through
+                  interactive cards, a myth-or-fact quiz, stories of well-known
+                  people with Parkinson's and links to where to get help. Made
+                  from my own experience as a relative, and a prototype I hope
+                  to develop together with Parkinsonforbundet.
+                </p>
+
+                <ul class="project-tags">
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>JavaScript</li>
+                </ul>
+
+                <div class="project-links">
+                  <a
+                    href="https://github.com/Osbakk88/Dopamin-"
+                    class="btn btn-outline"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    GitHub
+                  </a>
+
+                  <a
+                    href="https://parkinsondopamin.netlify.app/"
+                    class="btn btn-primary"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Live Demo ↗
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-image">
+                <img
+                  src="assets/Atrium auction.jpg"
+                  alt="Atrium Auctionarium online auction marketplace"
+                  loading="lazy"
+                />
+              </div>
+
+              <div class="project-content">
+                <h3>Atrium Auctionarium</h3>
+
+                <p>
+                  Auction marketplace where users can browse listings, place
+                  bids and manage their own profile and listings. Built with
+                  TypeScript and Tailwind CSS on the Noroff Auction API.
+                </p>
+
+                <ul class="project-tags">
+                  <li>TypeScript</li>
+                  <li>Tailwind</li>
+                  <li>API</li>
+                </ul>
+
+                <div class="project-links">
+                  <a
+                    href="https://atrium-auctionarium.netlify.app/"
+                    class="btn btn-primary"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Live Demo ↗
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-image">
+                <img
+                  src="assets/modehub.jpg"
+                  alt="Modehub online fashion shop"
+                  loading="lazy"
+                />
+              </div>
+
+              <div class="project-content">
+                <h3>Modehub</h3>
+
+                <p>
+                  Responsive e-commerce platform featuring product browsing,
+                  shopping cart functionality and user authentication.
+                </p>
+
+                <ul class="project-tags">
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>JavaScript</li>
+                </ul>
+
+                <div class="project-links">
+                  <a
+                    href="https://github.com/osbakk88/Exam2"
+                    class="btn btn-outline"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    GitHub
+                  </a>
+
+                  <a
+                    href="https://osbakk88.github.io/Project-Exam-1-/"
+                    class="btn btn-primary"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Live Demo ↗
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-image">
+                <img
+                  src="assets/rainydays.jpg"
+                  alt="Rainydays jacket e-commerce website"
+                  loading="lazy"
+                />
+              </div>
+
+              <div class="project-content">
+                <h3>Rainydays</h3>
+
+                <p>
+                  Premium Norwegian jacket e-commerce site featuring modern
+                  designs, gender-specific collections and shopping cart
+                  functionality.
+                </p>
+
+                <ul class="project-tags">
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>JavaScript</li>
+                </ul>
+
+                <div class="project-links">
+                  <a
+                    href="https://github.com/osbakk88/Rainydays-24"
+                    class="btn btn-outline"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    GitHub
+                  </a>
+
+                  <a
+                    href="https://osbakk88.github.io/Rainydays-24/"
+                    class="btn btn-primary"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Live Demo ↗
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-image">
+                <img
+                  src="assets/museum.jpg"
+                  alt="Community Science Museum website"
+                  loading="lazy"
+                />
+              </div>
+
+              <div class="project-content">
+                <h3>Community Science Museum</h3>
+
+                <p>
+                  Interactive science museum website with exhibitions,
+                  educational programs for children and teachers, and
+                  accessibility-focused design.
+                </p>
+
+                <ul class="project-tags">
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>Responsive Design</li>
+                </ul>
+
+                <div class="project-links">
+                  <a
+                    href="https://github.com/osbakk88/semester-project1"
+                    class="btn btn-outline"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    GitHub
+                  </a>
+
+                  <a
+                    href="https://osbakk88.github.io/Semester-project1-24/"
+                    class="btn btn-primary"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Live Demo ↗
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- About preview -->
+
+      <section class="about-preview section">
+        <div class="container about-preview-grid">
+          <div class="about-preview-image">
+            <img
+              src="assets/Christina4.png"
+              alt="Christina Osbakk"
+              width="856"
+              height="1837"
+              loading="lazy"
+            />
+          </div>
+
+          <div class="about-preview-content">
+            <p class="eyebrow">About me</p>
+
+            <h2 class="section-title">More Than Code</h2>
+
+            <p>
+              I'm Christina, a Front-End Development student based in Bodø,
+              Norway, with a background in healthcare and a passion for
+              technology and design.
+            </p>
+
+            <p>
+              I combine curiosity for technology with a strong interest in
+              design, structure and creating solutions that feel good to use.
+            </p>
+
+            <ul class="about-highlights">
+              <li>Clean &amp; structured code</li>
+              <li>User-focused design</li>
+              <li>Attention to detail</li>
+            </ul>
+
+            <a href="about.html" class="btn btn-primary">
+              Read More About Me ↗
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills section -->
+
+      <section class="skills section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">My expertise</p>
+            <h2 class="section-title">What I Do</h2>
+          </div>
+
+          <div class="skills-grid">
+            <article class="skill-card">
+              <span class="skill-icon" aria-hidden="true">✧</span>
               <h3>UI/UX Design</h3>
-              <p>Creating beautiful, user-friendly interfaces</p>
-            </div>
-            <div class="skill-card">
-              <div class="skill-icon" role="img" aria-label="Code icon">💻</div>
+              <p>Creating beautiful, intuitive and user-friendly interfaces.</p>
+            </article>
+
+            <article class="skill-card">
+              <span class="skill-icon" aria-hidden="true">&lt;/&gt;</span>
               <h3>Responsive Web</h3>
-              <p>Mobile-first, accessible websites</p>
-            </div>
-            <div class="skill-card">
-              <div class="skill-icon" role="img" aria-label="AI icon">🤖</div>
+              <p>
+                Building accessible websites that work across different screen
+                sizes.
+              </p>
+            </article>
+
+            <article class="skill-card">
+              <span class="skill-icon" aria-hidden="true">✳</span>
               <h3>AI-Assisted Coding</h3>
               <p>
-                Exploring innovative AI tools to enhance development workflow
+                Exploring AI tools to enhance development workflows and
+                continuous learning.
               </p>
-            </div>
-            <div class="skill-card">
-              <div class="skill-icon" role="img" aria-label="Performance icon">
-                ⚡
-              </div>
+            </article>
+
+            <article class="skill-card">
+              <span class="skill-icon" aria-hidden="true">↗</span>
               <h3>Performance</h3>
-              <p>Fast, optimized user experiences</p>
-            </div>
-          </div>
-        </section>
-
-        <!-- Downloads: CV + Cover Letter -->
-        <section class="resources">
-          <div class="resources-inner">
-            <a class="btn btn-outline" href="assets/Christina_CV.pdf" download
-              >Download CV (PDF)</a
-            >
-            <a
-              class="btn btn-outline"
-              href="assets/Christina_CoverLetter.pdf"
-              download
-              >Download Cover Letter (PDF)</a
-            >
-          </div>
-        </section>
-
-        <!-- Projects Section -->
-        <section class="projects" id="projects">
-          <h2 class="section-title">Selected Projects</h2>
-          <div class="projects-grid">
-            <article class="project-card">
-              <img
-                src="assets/Atrium auction.jpg"
-                alt="Atrium Auctionarium online fashion shop"
-                class="project-thumb"
-              />
-              <h3 class="project-title">Atrium Auctionarium</h3>
-              <p class="project-teaser">
-                Auction marketplace where users can browse listings, place bids
-                and manage their own profile and listings. Built with TypeScript
-                and Tailwind CSS on the Noroff Auction API.
-              </p>
-              <div class="project-links">
-                <a
-                  class="btn btn-ghost"
-                  href="https://atrium-auctionarium.netlify.app/"
-                  target="_blank"
-                  rel="noopener"
-                  aria-label="View Atrium Auctionarium project on GitHub (opens in new tab)"
-                  >GitHub</a
-                >
-                <a
-                  class="btn btn-primary"
-                  href="https://atrium-auctionarium.netlify.app/"
-                  target="_blank"
-                  rel="noopener"
-                  aria-label="View Atrium Auctionarium live demo (opens in new tab)"
-                  >Live Demo</a
-                >
-              </div>
-            </article>
-            <article class="project-card">
-              <img
-                src="assets/rainydays.jpg"
-                alt="Rainydays jacket e-commerce website"
-                class="project-thumb"
-              />
-              <h3 class="project-title">Rainydays</h3>
-              <p class="project-teaser">
-                Premium Norwegian jacket e-commerce site featuring modern
-                designs, gender-specific collections, and shopping cart
-                functionality.
-              </p>
-              <div class="project-links">
-                <a
-                  class="btn btn-ghost"
-                  href="https://github.com/osbakk88/Rainydays-24"
-                  target="_blank"
-                  rel="noopener"
-                  aria-label="View Rainydays project on GitHub (opens in new tab)"
-                  >GitHub</a
-                >
-                <a
-                  class="btn btn-primary"
-                  href="https://osbakk88.github.io/Rainydays-24/"
-                  target="_blank"
-                  rel="noopener"
-                  aria-label="View Rainydays live demo (opens in new tab)"
-                  >Live Demo</a
-                >
-              </div>
-            </article>
-
-            <article class="project-card">
-              <img
-                src="assets/museum.jpg"
-                alt="Community Science Museum website"
-                class="project-thumb"
-              />
-              <h3 class="project-title">Community Science Museum</h3>
-              <p class="project-teaser">
-                Interactive science museum website with exhibitions, educational
-                programs for kids and teachers, and accessibility-focused
-                design.
-              </p>
-              <div class="project-links">
-                <a
-                  class="btn btn-ghost"
-                  href="https://github.com/osbakk88/semester-project1"
-                  target="_blank"
-                  rel="noopener"
-                  aria-label="View Community Science Museum project on GitHub (opens in new tab)"
-                  >GitHub</a
-                >
-                <a
-                  class="btn btn-primary"
-                  href="https://osbakk88.github.io/Semester-project1-24/"
-                  target="_blank"
-                  rel="noopener"
-                  aria-label="View Community Science Museum live demo (opens in new tab)"
-                  >Live Demo</a
-                >
-              </div>
-            </article>
-
-            <article class="project-card">
-              <img
-                src="assets/modehub.jpg"
-                alt="Modehub online fashion shop"
-                class="project-thumb"
-              />
-              <h3 class="project-title">Modehub</h3>
-              <p class="project-teaser">
-                Responsive e-commerce platform featuring product browsing,
-                shopping cart functionality, and user authentication for online
-                shopping.
-              </p>
-              <div class="project-links">
-                <a
-                  class="btn btn-ghost"
-                  href="https://github.com/osbakk88/Exam2"
-                  target="_blank"
-                  rel="noopener"
-                  aria-label="View Modehub project on GitHub (opens in new tab)"
-                  >GitHub</a
-                >
-                <a
-                  class="btn btn-primary"
-                  href="https://osbakk88.github.io/Project-Exam-1-/"
-                  target="_blank"
-                  rel="noopener"
-                  aria-label="View Modehub live demo (opens in new tab)"
-                  >Live Demo</a
-                >
-              </div>
+              <p>Creating fast, optimized and enjoyable user experiences.</p>
             </article>
           </div>
-        </section>
+        </div>
+      </section>
 
-        <!-- Testimonials Section -->
-        <section class="testimonials">
-          <h2 class="section-title">Teachers Feedback</h2>
+      <!-- Testimonials section -->
+
+      <section class="testimonials section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Feedback</p>
+            <h2 class="section-title">Teachers Feedback</h2>
+          </div>
+
           <div class="testimonials-grid">
-            <div class="testimonial-card">
-              <p class="testimonial-text">
-                "Congratulations! You have passed Agency 1. You successfully led
+            <blockquote class="testimonial-card">
+              <span class="quote-icon" aria-hidden="true">“</span>
+
+              <p>
+                Congratulations! You have passed Agency 1. You successfully led
                 the team through four sprints and excelled particularly in
                 communication. Overall, you have excelled in your role and
-                demonstrated strong leadership. Well done, and keep it up!"
+                demonstrated strong leadership. Well done, and keep it up!
               </p>
-              <p class="testimonial-author">- Agency 1 Instructor</p>
-            </div>
-            <div class="testimonial-card">
-              <p class="testimonial-text">
-                "Excellent colour scheme using a black header/footer with
+
+              <cite>— Agency 1 Instructor</cite>
+            </blockquote>
+
+            <blockquote class="testimonial-card">
+              <span class="quote-icon" aria-hidden="true">“</span>
+
+              <p>
+                Excellent colour scheme using a black header/footer with
                 cream/beige content areas. The high contrast ensures
                 readability, and the dark theme with white text provides strong
                 accessibility. The neutral colour palette looks professional and
-                cohesive across the application."
+                cohesive across the application.
               </p>
-              <p class="testimonial-author">- Project Exam Teacher</p>
-            </div>
-          </div>
-        </section>
 
-        <!-- Contact Section -->
-        <section class="contact" id="contact">
-          <h2 class="section-title">Get In Touch</h2>
+              <cite>— Project Exam Teacher</cite>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <!-- Resources section -->
+
+      <section class="resources section">
+        <div class="container">
+          <p class="eyebrow">My background</p>
+
+          <h2 class="section-title">Want to Know More?</h2>
+
+          <div class="resources-inner">
+            <a href="assets/Christina_CV.pdf" class="btn btn-primary" download>
+              Download CV ↓
+            </a>
+
+            <a
+              href="assets/Christina_CoverLetter.pdf"
+              class="btn btn-outline"
+              download
+            >
+              Cover Letter ↓
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact section -->
+
+      <section class="contact section" id="contact">
+        <div class="container">
+          <p class="eyebrow">Let's connect</p>
+
+          <h2 class="section-title">
+            Have an idea?
+            <span>Let's talk.</span>
+          </h2>
+
           <p class="contact-intro">
-            I'm always open to discussing new projects, creative ideas, or
+            I'm always open to discussing new projects, creative ideas or
             opportunities.
           </p>
+
           <div class="contact-links">
-            <a
-              href="mailto:osbakk88@hotmail.com"
-              class="contact-link"
-              aria-label="Send email to Christina Osbakk"
-            >
-              <span class="contact-icon" role="img" aria-label="Email icon"
-                >✉️</span
-              >
-              <span class="contact-label">Email Me</span>
+            <a href="mailto:osbakk88@hotmail.com" class="btn btn-primary">
+              Email Me ↗
             </a>
+
             <a
               href="https://www.linkedin.com/in/christina-anett-o-8b46602a8/"
-              class="contact-link"
+              class="btn btn-outline"
               target="_blank"
-              rel="noopener"
-              aria-label="Visit Christina's LinkedIn profile (opens in new tab)"
+              rel="noopener noreferrer"
             >
-              <span class="contact-icon" role="img" aria-label="LinkedIn icon"
-                >💼</span
-              >
-              <span class="contact-label">LinkedIn</span>
+              LinkedIn ↗
             </a>
+
             <a
               href="https://github.com/Osbakk88"
-              class="contact-link"
+              class="btn btn-outline"
               target="_blank"
-              rel="noopener"
-              aria-label="Visit Christina's GitHub profile (opens in new tab)"
+              rel="noopener noreferrer"
             >
-              <span class="contact-icon" role="img" aria-label="GitHub icon"
-                >💻</span
-              >
-              <span class="contact-label">GitHub</span>
+              GitHub ↗
             </a>
           </div>
-        </section>
-      </div>
-    </div>
+        </div>
+      </section>
+    </main>
 
-    <!-- Footer Section -->
-    <footer>
-      <div class="container">
-        <p>&copy; 2025 Christina's Portfolio. All rights reserved.</p>
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>
+          &copy; <span class="current-year">2026</span>
+          Christina Anett Osbakk
+        </p>
+
+        <p>Designed &amp; built with care ♡</p>
       </div>
     </footer>
   </body>

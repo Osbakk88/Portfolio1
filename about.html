@@ -1,174 +1,310 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
     <meta
       name="description"
-      content="About Christina Anett Osbakk - Front-End Development student with a background in healthcare, passionate about web development and AI-assisted coding."
+      content="About Christina Anett Osbakk - Front-End Development student with a background in healthcare."
     />
-    <meta
-      name="keywords"
-      content="front-end developer, web developer, about, biography, skills"
-    />
+
     <meta name="author" content="Christina Anett Osbakk" />
-    <title>About Christina Osbakk - Front-End Developer</title>
+
+    <title>About Me | Christina Osbakk</title>
+
     <link rel="stylesheet" href="style.css" />
     <script src="portfolio.js" defer></script>
   </head>
+
   <body>
-    <!-- Skip to main content link for accessibility -->
-    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <a href="#main-content" class="skip-link"> Skip to main content </a>
 
-    <div class="container">
-      <div class="main" id="main-content">
-        <!-- About Hero Section -->
-        <section class="about-hero">
+    <header class="site-header">
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html" class="brand">
+          CAO
+          <span>Christina Anett Osbakk</span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Open navigation"
+          aria-expanded="false"
+          aria-controls="site-links"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="site-links" id="site-links">
+          <a href="index.html">Home</a>
+          <a href="index.html#projects">Work</a>
+          <a href="about.html" aria-current="page">About</a>
+          <a href="index.html#contact">Contact</a>
+
+          <a
+            href="https://github.com/Osbakk88"
+            class="nav-github"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub ↗
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <!-- About hero -->
+
+      <section class="about-hero">
+        <div class="container about-hero-grid">
           <div class="about-hero-content">
-            <h1 class="page-title">About Me</h1>
-            <p class="page-subtitle">
-              Front-End Development Student | AI Coding Enthusiast
+            <p class="eyebrow">Get to know me</p>
+
+            <h1 class="page-title">
+              More Than<br />
+              <span>Just Code.</span>
+            </h1>
+
+            <p class="page-subtitle">Front-End Development Student</p>
+
+            <p class="about-intro">
+              Combining a background in healthcare with a passion for
+              technology, creativity and user-centered design.
             </p>
+
+            <a href="assets/Christina_CV.pdf" class="btn btn-primary" download>
+              Download CV ↓
+            </a>
           </div>
-        </section>
 
-        <!-- Introduction with Icon -->
-        <section class="infoContainer">
-          <div class="devInfo">
-            <div class="about-layout">
-              <div class="floating-card">
-                <span class="code-icon">{ }</span>
-              </div>
-              <div class="text-content">
-                <div class="hello"><h2>Hello there</h2></div>
-                <div class="columns">
-                  <p>
-                    My name is Christina, and I'm a Front-End Development
-                    student with a long background in healthcare. For many years
-                    I worked closely with people, routines and complex systems —
-                    and along the way I discovered how much I enjoy solving
-                    problems, creating order and making things easier for
-                    others.
-                  </p>
-                  <p>
-                    That's what led me to front-end development. I love building
-                    clean interfaces, working visually in Figma and bringing
-                    designs to life with HTML, CSS and JavaScript.
-                  </p>
-                  <p>
-                    I'm curious by nature, detail-oriented, and I enjoy learning
-                    new tools — including using AI to improve workflows and code
-                    quality. I'm now working toward becoming a full-fledged
-                    front-end developer and building a portfolio that reflects
-                    both my creativity and my dedication.
-                  </p>
-                </div>
-              </div>
-            </div>
+          <div class="about-portrait">
+            <img
+              src="assets/Christina4.png"
+              alt="Portrait of Christina Osbakk"
+              width="856"
+              height="1837"
+            />
           </div>
-        </section>
+        </div>
+      </section>
 
-        <!-- Detailed About Section -->
-        <section class="about-details">
-          <div class="about-container">
-            <div class="about-section">
-              <h2>My Journey</h2>
-              <p>
-                My journey into front-end development began with a growing
-                curiosity for how digital solutions are built, and how good
-                design can make information clearer and everyday tasks easier.
-                Since starting my studies in January 2024, I've been steadily
-                building my skills through hands-on projects, problem-solving
-                and continuous learning.
-              </p>
-              <p>
-                What motivates me most is the process of turning ideas into
-                something visual and functional — from early sketches in Figma
-                to structured HTML, styled layouts and interactive JavaScript.
-                Every project teaches me something new, whether it's
-                accessibility, clean structure, responsiveness or better
-                workflow.
-              </p>
-              <p>
-                As I progress through my studies, I'm focused on expanding both
-                my technical skills and my ability to create intuitive,
-                user-friendly experiences. This portfolio represents the
-                beginning of that journey — and I'm excited for everything I'll
-                continue to build and learn along the way.
-              </p>
+      <!-- Introduction and detailed about sections -->
+      <section class="about-details section">
+        <div class="about-container">
+          <article class="about-section">
+            <p class="eyebrow">01 — Introduction</p>
+
+            <h2>Hello, I'm Christina.</h2>
+
+            <p>
+              I'm a front-end development student based in Bodø, Northern
+              Norway, with an eye for design, a structured approach to
+              problem-solving, and a genuine interest in technology.
+            </p>
+
+            <p>
+              I enjoy bringing ideas to life through code and creating digital
+              experiences that are visually engaging, intuitive, and easy to
+              use.
+            </p>
+
+            <p>
+              I'm naturally curious, detail-oriented, and enjoy challenging
+              myself. I like understanding how things work, questioning existing
+              solutions, and finding ways to make them better.
+            </p>
+          </article>
+
+          <!-- My journey -->
+
+          <article class="about-section">
+            <p class="eyebrow">02 — My background</p>
+
+            <h2>From Healthcare to Technology</h2>
+
+            <p>
+              My path into technology hasn't been entirely traditional. With
+              over 15 years of experience in healthcare, I've worked in
+              environments where accuracy, communication, and efficient digital
+              systems are essential.
+            </p>
+
+            <p>
+              Working with complex systems has given me a first-hand
+              understanding of how technology can either simplify or complicate
+              everyday tasks. This perspective influences how I approach design
+              and development today.
+            </p>
+
+            <p>
+              In January 2024, I began studying Front-End Development at Noroff,
+              where I've gained practical experience in responsive web
+              development, API integration, programming, and interface design.
+            </p>
+
+            <p>
+              For me, becoming a developer isn't about starting over. It's about
+              building on years of professional experience and bringing that
+              knowledge into a new field.
+            </p>
+          </article>
+
+          <!-- AI and development -->
+
+          <article class="about-section">
+            <p class="eyebrow">03 — My approach</p>
+
+            <h2>How I Approach Development</h2>
+
+            <p>
+              I enjoy the process of taking a project from its initial concept
+              to a functional website. From wireframes and prototypes in Figma
+              to implementation, testing, and refinement, I care about both the
+              visual details and the functionality behind them.
+            </p>
+
+            <p>
+              My approach focuses on structured code, responsive layouts,
+              accessibility, and thoughtful design decisions.
+            </p>
+
+            <p>
+              I'm also interested in emerging technologies, including
+              AI-assisted development. I use AI as a supporting tool for
+              learning, debugging, and exploring alternative solutions, while
+              recognising the importance of understanding, reviewing, and
+              testing the code myself.
+            </p>
+
+            <p>
+              I believe being a good developer is not about knowing everything,
+              but about knowing how to approach a problem, find reliable
+              answers, and keep improving.
+            </p>
+          </article>
+
+          <!-- Away from the keyboard -->
+
+          <article class="about-section">
+            <p class="eyebrow">04 — Outside development</p>
+
+            <h2>Away From the Keyboard</h2>
+
+            <p>
+              Away from my computer, much of my time is spent with my Finnish
+              Lapphund, Ailo, who is a big part of my everyday life.
+            </p>
+
+            <p>
+              I enjoy climbing, downhill skiing, travelling, and spending time
+              outdoors. I also love knitting, which gives me a creative outlet
+              away from the digital world.
+            </p>
+
+            <p>
+              On quieter days, you'll usually find me watching an interesting
+              documentary, getting caught up in a good TV series, or enjoying a
+              movie with family and friends.
+            </p>
+          </article>
+
+          <!-- Technologies -->
+
+          <article class="about-section">
+            <p class="eyebrow">05 — My toolbox</p>
+
+            <h2>Technologies &amp; Tools</h2>
+
+            <div class="tool-group">
+              <h3>Languages</h3>
+              <ul class="hero-tech">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+                <li>TypeScript</li>
+              </ul>
             </div>
 
-            <div class="about-section">
-              <h2>AI & Development</h2>
-              <p>
-                One of my passions is exploring how AI can enhance the
-                development process. I'm fascinated by AI-assisted coding tools
-                and how they can help developers write better code, solve
-                problems more efficiently, and learn new concepts faster.
-              </p>
-              <p>
-                I believe that combining human creativity with AI capabilities
-                opens up exciting possibilities for building innovative web
-                solutions.
-              </p>
+            <div class="tool-group">
+              <h3>Styling &amp; Development</h3>
+              <ul class="hero-tech">
+                <li>Sass</li>
+                <li>Tailwind CSS</li>
+                <li>Vite</li>
+                <li>npm</li>
+                <li>REST APIs</li>
+              </ul>
             </div>
 
-            <div class="about-section">
-              <h2>Beyond Coding</h2>
-              <p>
-                In my free time, I enjoy reading books, watching movies, and
-                spending time with my family and friends. I also love to travel
-                and explore new places, which gives me fresh perspectives and
-                inspiration for my work.
-              </p>
-              <p>
-                I am passionate about technology and how it can be used to
-                improve our lives. I am always looking for new challenges and
-                opportunities to learn and grow, both personally and
-                professionally.
-              </p>
+            <div class="tool-group">
+              <h3>Design &amp; Prototyping</h3>
+              <ul class="hero-tech">
+                <li>Figma</li>
+                <li>UI/UX</li>
+                <li>Wireframing</li>
+                <li>Prototyping</li>
+              </ul>
             </div>
 
-            <div class="about-section">
-              <h2>Let's Connect</h2>
-              <p>
-                If you have any questions or would like to connect, feel free to
-                reach out to me. I'm always open to discussing new projects,
-                creative ideas, or opportunities to be part of your visions.
-              </p>
-              <div class="about-cta">
-                <a href="index.html#projects" class="btn btn-primary"
-                  >View My Projects</a
-                >
-                <a href="index.html#contact" class="btn btn-outline"
-                  >Get In Touch</a
-                >
-                <a
-                  href="assets/Christina_CV.pdf"
-                  class="btn btn-outline"
-                  download
-                  >Download CV</a
-                >
-              </div>
+            <div class="tool-group">
+              <h3>Workflow &amp; Quality</h3>
+              <ul class="hero-tech">
+                <li>Git</li>
+                <li>GitHub</li>
+                <li>VS Code</li>
+                <li>Lighthouse</li>
+                <li>GitHub Projects</li>
+              </ul>
             </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Contact -->
+
+      <section class="contact section">
+        <div class="container">
+          <p class="eyebrow">Let's connect</p>
+
+          <h2 class="section-title">
+            Let's Build <span>Something Together.</span>
+          </h2>
+
+          <p class="contact-intro">
+            I'm interested in opportunities where I can contribute, collaborate,
+            and continue growing as a developer. Whether you have a project in
+            mind, a potential job opportunity, or simply want to connect, I'd
+            love to hear from you.
+          </p>
+
+          <div class="contact-links">
+            <a href="index.html#projects" class="btn btn-primary">
+              View My Projects ↗
+            </a>
+
+            <a href="index.html#contact" class="btn btn-outline">
+              Get In Touch
+            </a>
+
+            <a href="index.html" class="btn btn-outline"> ← Back to Home </a>
           </div>
-        </section>
+        </div>
+      </section>
+    </main>
 
-        <!-- Back to Home Section -->
-        <section class="back-to-home">
-          <a href="index.html" class="btn btn-primary">← Back to Home</a>
-        </section>
-      </div>
-    </div>
-
-    <!-- Footer -->
-    <footer>
-      <div class="container">
-        <p>&copy; 2025 Christina's Portfolio. All rights reserved.</p>
+    <footer class="site-footer">
+      <div class="container footer-inner">
         <p>
-          <a href="index.html">Home</a> |
-          <a href="about.html">About</a>
+          &copy; <span class="current-year">2026</span>
+          Christina Anett Osbakk
         </p>
+
+        <p>Designed &amp; built with care ♡</p>
       </div>
     </footer>
   </body>
